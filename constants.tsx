@@ -6,7 +6,7 @@ export const MIN_NODE_WIDTH = 150;
 export const MAX_NODE_WIDTH = 600;
 export const MIN_NODE_HEIGHT = 50;
 
-// 节点类型
+// 节点类型--
 export const NODE_TYPE_PROPS: {
     [key in NodeType]: {
         label: string;
